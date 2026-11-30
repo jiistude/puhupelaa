@@ -1,21 +1,6 @@
 {
-  "paivitetty": "29. marraskuuta 2026 klo 13.49",
+  "paivitetty": "30. marraskuuta 2026 klo 2.06",
   "tulevat": [
-    {
-      "match_id": "1006805",
-      "alku": "2026-11-29T15:00:00.000Z",
-      "paiva": "2026-11-29",
-      "kello": "17:00",
-      "koti": "Team Pajulahti",
-      "vieras": "PuHu",
-      "sarja": "Miesten I divisioona B",
-      "halli": "Luhta Areena, Salpausselänkatu 7, Lahti",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006805/preview",
-      "joukkue": "PuHu Miehet",
-      "tunniste": "miehet",
-      "paikka": "vieras",
-      "striimi": "https://koristv.fi/team-pajulahti-m1/games/g/13ecv9da"
-    },
     {
       "match_id": "1006885",
       "alku": "2026-12-04T16:30:00.000Z",
