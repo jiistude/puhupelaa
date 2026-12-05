@@ -1,6 +1,6 @@
 {
   "versio": 1,
-  "paivitetty": "5. joulukuuta 2026 klo 13.48",
+  "paivitetty": "6. joulukuuta 2026 klo 1.59",
   "sivu": "https://pelit.puhujuniorit.fi",
   "huomautus": "Vapaa pääsy",
   "kesto_min": 120,
@@ -15,18 +15,6 @@
     }
   },
   "kotipelit": [
-    {
-      "alku": "2026-12-05T15:00:00.000Z",
-      "paiva": "2026-12-05",
-      "kello": "17:00",
-      "koti": "PuHu",
-      "vieras": "Kataja Basket Academy",
-      "joukkue": "miehet",
-      "sarja": "Miesten I divisioona B",
-      "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006886/preview",
-      "striimi": "https://koristv.fi/puhu-m1/games/g/dsdy64td"
-    },
     {
       "alku": "2026-12-13T15:00:00.000Z",
       "paiva": "2026-12-13",

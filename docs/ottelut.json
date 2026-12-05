@@ -1,21 +1,6 @@
 {
-  "paivitetty": "5. joulukuuta 2026 klo 13.48",
+  "paivitetty": "6. joulukuuta 2026 klo 1.59",
   "tulevat": [
-    {
-      "match_id": "1006886",
-      "alku": "2026-12-05T15:00:00.000Z",
-      "paiva": "2026-12-05",
-      "kello": "17:00",
-      "koti": "PuHu",
-      "vieras": "Kataja Basket Academy",
-      "sarja": "Miesten I divisioona B",
-      "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006886/preview",
-      "joukkue": "PuHu Miehet",
-      "tunniste": "miehet",
-      "paikka": "koti",
-      "striimi": "https://koristv.fi/puhu-m1/games/g/dsdy64td"
-    },
     {
       "match_id": "1019747",
       "alku": "2026-12-06T12:00:00.000Z",
