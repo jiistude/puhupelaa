@@ -1,6 +1,6 @@
 {
   "versio": 1,
-  "paivitetty": "4. joulukuuta 2026 klo 6.08",
+  "paivitetty": "5. joulukuuta 2026 klo 2.54",
   "sivu": "https://pelit.puhujuniorit.fi",
   "huomautus": "Vapaa pääsy",
   "kesto_min": 120,
@@ -15,18 +15,6 @@
     }
   },
   "kotipelit": [
-    {
-      "alku": "2026-12-04T16:30:00.000Z",
-      "paiva": "2026-12-04",
-      "kello": "18:30",
-      "koti": "PuHu",
-      "vieras": "Turun NMKY",
-      "joukkue": "miehet",
-      "sarja": "Miesten I divisioona B",
-      "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006885/preview",
-      "striimi": "https://koristv.fi/puhu-m1/games/g/2tyniyd"
-    },
     {
       "alku": "2026-12-05T15:00:00.000Z",
       "paiva": "2026-12-05",
@@ -158,6 +146,18 @@
       "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
       "linkki": "https://tulospalvelu.basket.fi/match/1019780/preview",
       "striimi": "https://koristv.fi/puhuttaret/games/g/p2s4xv1u"
+    },
+    {
+      "alku": "2027-02-26T18:00:00.000Z",
+      "paiva": "2027-02-26",
+      "kello": "20:00",
+      "koti": "PuHu",
+      "vieras": "Team Pajulahti",
+      "joukkue": "miehet",
+      "sarja": "Miesten I divisioona B",
+      "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
+      "linkki": "https://tulospalvelu.basket.fi/match/1006891/preview",
+      "striimi": "https://koristv.fi/puhu-m1/games/g/w9jg22ml"
     }
   ]
 }
