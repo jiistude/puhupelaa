@@ -1,21 +1,6 @@
 {
-  "paivitetty": "6. joulukuuta 2026 klo 13.45",
+  "paivitetty": "7. joulukuuta 2026 klo 2.10",
   "tulevat": [
-    {
-      "match_id": "1019747",
-      "alku": "2026-12-06T12:00:00.000Z",
-      "paiva": "2026-12-06",
-      "kello": "14:00",
-      "koti": "ToPo II",
-      "vieras": "Puhuttaret",
-      "sarja": "Naisten I divisioona",
-      "halli": "Pirkkolahalli, Pirkkolan metsätie 8, Helsinki",
-      "linkki": "https://tulospalvelu.basket.fi/match/1019747/preview",
-      "joukkue": "Puhuttaret",
-      "tunniste": "puhuttaret",
-      "paikka": "vieras",
-      "striimi": "https://koristv.fi/topo-n1/games/g/q1l3qqae"
-    },
     {
       "match_id": "1019775",
       "alku": "2026-12-13T15:00:00.000Z",
