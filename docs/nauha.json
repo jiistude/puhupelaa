@@ -1,6 +1,6 @@
 {
   "versio": 1,
-  "paivitetty": "13. joulukuuta 2026 klo 9.31",
+  "paivitetty": "13. joulukuuta 2026 klo 19.29",
   "sivu": "https://pelit.puhujuniorit.fi",
   "huomautus": "Vapaa pääsy",
   "kesto_min": 120,
@@ -15,18 +15,6 @@
     }
   },
   "kotipelit": [
-    {
-      "alku": "2026-12-13T15:00:00.000Z",
-      "paiva": "2026-12-13",
-      "kello": "17:00",
-      "koti": "Puhuttaret",
-      "vieras": "Pyrintö Akatemia",
-      "joukkue": "puhuttaret",
-      "sarja": "Naisten I divisioona",
-      "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
-      "linkki": "https://tulospalvelu.basket.fi/match/1019775/preview",
-      "striimi": "https://koristv.fi/puhuttaret/games/g/y0i1be4v"
-    },
     {
       "alku": "2026-12-18T15:30:00.000Z",
       "paiva": "2026-12-18",
