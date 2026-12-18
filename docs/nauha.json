@@ -1,6 +1,6 @@
 {
   "versio": 1,
-  "paivitetty": "18. joulukuuta 2026 klo 11.27",
+  "paivitetty": "18. joulukuuta 2026 klo 23.54",
   "sivu": "https://pelit.puhujuniorit.fi",
   "huomautus": "Vapaa pääsy",
   "kesto_min": 120,
@@ -15,30 +15,6 @@
     }
   },
   "kotipelit": [
-    {
-      "alku": "2026-12-18T15:30:00.000Z",
-      "paiva": "2026-12-18",
-      "kello": "17:30",
-      "koti": "Puhuttaret",
-      "vieras": "Pantterit",
-      "joukkue": "puhuttaret",
-      "sarja": "Naisten I divisioona",
-      "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
-      "linkki": "https://tulospalvelu.basket.fi/match/1019776/preview",
-      "striimi": "https://koristv.fi/puhuttaret/games/g/6r00vlt9"
-    },
-    {
-      "alku": "2026-12-18T18:00:00.000Z",
-      "paiva": "2026-12-18",
-      "kello": "20:00",
-      "koti": "PuHu",
-      "vieras": "Hyvinkään Ponteva",
-      "joukkue": "miehet",
-      "sarja": "Miesten I divisioona B",
-      "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006887/preview",
-      "striimi": "https://koristv.fi/puhu-m1/games/g/9eront96"
-    },
     {
       "alku": "2027-01-10T15:00:00.000Z",
       "paiva": "2027-01-10",

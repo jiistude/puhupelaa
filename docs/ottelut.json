@@ -1,36 +1,6 @@
 {
-  "paivitetty": "18. joulukuuta 2026 klo 11.27",
+  "paivitetty": "18. joulukuuta 2026 klo 23.54",
   "tulevat": [
-    {
-      "match_id": "1019776",
-      "alku": "2026-12-18T15:30:00.000Z",
-      "paiva": "2026-12-18",
-      "kello": "17:30",
-      "koti": "Puhuttaret",
-      "vieras": "Pantterit",
-      "sarja": "Naisten I divisioona",
-      "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
-      "linkki": "https://tulospalvelu.basket.fi/match/1019776/preview",
-      "joukkue": "Puhuttaret",
-      "tunniste": "puhuttaret",
-      "paikka": "koti",
-      "striimi": "https://koristv.fi/puhuttaret/games/g/6r00vlt9"
-    },
-    {
-      "match_id": "1006887",
-      "alku": "2026-12-18T18:00:00.000Z",
-      "paiva": "2026-12-18",
-      "kello": "20:00",
-      "koti": "PuHu",
-      "vieras": "Hyvinkään Ponteva",
-      "sarja": "Miesten I divisioona B",
-      "halli": "Vantaan Energia Areena, Rajatorpantie 23, Vantaa",
-      "linkki": "https://tulospalvelu.basket.fi/match/1006887/preview",
-      "joukkue": "PuHu Miehet",
-      "tunniste": "miehet",
-      "paikka": "koti",
-      "striimi": "https://koristv.fi/puhu-m1/games/g/9eront96"
-    },
     {
       "match_id": "1006787",
       "alku": "2027-01-08T16:30:00.000Z",
